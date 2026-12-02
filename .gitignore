@@ -1,0 +1,26 @@
+# STM32CubeIDE build output
+nucleo/Debug/
+nucleo/Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# CubeIDE workspace files
+.metadata/
+.settings/
+*.launch
+.osx.project
+
+# macOS
+.DS_Store
+
+# Measurement logs (large, generated locally)
+*.txt
+
+# Arduino build cache
+arduino/*/build/
